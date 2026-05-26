@@ -93,5 +93,5 @@ It is about:
 ## Connect
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/esvianna/)
-- 🌐 [eduardovianna.com](https://eduardovianna.com)
+- 🌐 [VTIS](https://vtis.com.br)
 - 📍 Curitiba, Brazil — Open to Remote Worldwide
